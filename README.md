@@ -8,14 +8,14 @@
 ---
 
 ## 📖 **Table of Contents**  
-- [✨ Features](#-features)  
-- [📂 Project Structure](#-project-structure)  
-- [⚙️ Installation](#️-installation)  
-- [🚀 Usage](#-usage)  
-- [📊 Visual Results](#-visual-results)  
-- [🔮 Future Improvements](#-future-improvements)  
-- [🤝 Contributing](#-contributing)  
-- [👩‍💻 Author](#-author)  
+- [Features](#-features)  
+- [Project Structure](#-project-structure)  
+- [Installation](#️-installation)  
+- [Usage](#-usage)  
+- [Visual Results](#-visual-results)  
+- [Future Improvements](#-future-improvements)  
+- [Contributing](#-contributing)  
+- [Author](#-author)  
 
 ---
 
@@ -29,7 +29,7 @@
 
 ---
 
-## 📂 **Project Structure**  
+## **Project Structure**  
 
 fraud-detection/
 │
@@ -88,7 +88,10 @@ If you find this project helpful, please ⭐ the repo — it means a lot!
 Shreyansh Dubey
 
 🌐 Portfolio - https://shreyanshdubey09.github.io/shreyansh-dubey.github.io/
+
 💼 LinkedIn - https://www.linkedin.com/in/shreyanshdubey/
+
 🐙 GitHub - https://github.com/ShreyanshDubey09
+
 ✉️ Email: sdubey0009999@gmail.com
 
